@@ -1,0 +1,6 @@
+transcripts/
+coursera/
+.streamlit/secrets.toml
+.env
+.DS_Store
+__pycache__/
