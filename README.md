@@ -30,6 +30,3 @@ Open this folder in Claude Code and write `Start an interview`. About five minut
 
 Summaries of Andrej Karpathy's LLM video, the IBM Technology videos listed for the course, and Anthropic Academy's "AI Capabilities and Limitations" (reading pages, exercises and video captions). Each file links its source. The summaries of the Anthropic course (files 26-32) are shared under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), like the original. Full video transcripts are not included.
 
-## How it was built and limitations
-
-The summaries, question bank and code were drafted with an AI assistant (Claude Code). The summaries are based partly on automatic captions, and the question bank has not been fully checked by a person. Grading is done by a language model and can be wrong. The question bank, including the expected points, is public, so this is a practice tool and not a test.
